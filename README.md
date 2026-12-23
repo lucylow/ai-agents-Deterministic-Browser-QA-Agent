@@ -1,9 +1,3 @@
-# ai-agents-mobile-Deterministic-Browser-QA-Agent
-
-![](https://github.com/lucylow/ai-agents-Deterministic-Browser-QA-Agent/blob/main/4.png?raw=true)
-
-
-
 # Deterministic Browser QA Agent
 ### Multi-Agent Browser Automation for Reliable, Repeatable, and Explainable Software Testing
 
@@ -15,6 +9,9 @@
   <a href="https://qaagent-efhvwxw4.manus.space/">Live Demo</a> ·
   <a href="https://github.com/lucylow/ai-agents-Deterministic-Browser-QA-Agent">GitHub Repository</a>
 </p>
+
+![](https://github.com/lucylow/ai-agents-Deterministic-Browser-QA-Agent/blob/main/4.png?raw=true)
+
 
 ---
 
